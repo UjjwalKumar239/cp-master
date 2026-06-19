@@ -1,0 +1,72 @@
+[
+  {
+    "query_id": "eval_001",
+    "problem_statement": "Given an array of n integers, find the maximum sum of a contiguous subarray. n can be up to 2*10^5, values can be negative.",
+    "expected_tags": ["dp", "greedy"],
+    "expected_technique": "Kadane's algorithm / DP with running max",
+    "notes": "Classic maximum subarray sum problem"
+  },
+  {
+    "query_id": "eval_002",
+    "problem_statement": "You have n events, each with a start and end time. Find the maximum number of non-overlapping events you can attend.",
+    "expected_tags": ["greedy", "sortings"],
+    "expected_technique": "Greedy, sort by end time",
+    "notes": "Classic interval scheduling problem"
+  },
+  {
+    "query_id": "eval_003",
+    "problem_statement": "Given a weighted undirected graph with n nodes and m edges, find the shortest path from node 1 to every other node. Edge weights can be 0 or positive.",
+    "expected_tags": ["graphs", "shortest paths"],
+    "expected_technique": "Dijkstra's algorithm",
+    "notes": "Standard single-source shortest path, non-negative weights"
+  },
+  {
+    "query_id": "eval_004",
+    "problem_statement": "Given an array of n integers and q queries, each asking for the sum of elements between index l and r, answer all queries efficiently. Array values can be updated between queries.",
+    "expected_tags": ["data structures", "trees"],
+    "expected_technique": "Segment tree / Fenwick tree (BIT)",
+    "notes": "Range sum query with point updates"
+  },
+  {
+    "query_id": "eval_005",
+    "problem_statement": "Given a sorted array of n integers, determine if a target value exists in the array. n can be up to 10^6.",
+    "expected_tags": ["binary search"],
+    "expected_technique": "Binary search",
+    "notes": "Textbook binary search"
+  },
+  {
+    "query_id": "eval_006",
+    "problem_statement": "You are given n items, each with a weight and a value, and a knapsack with capacity W. Maximize total value without exceeding capacity. Each item can be used at most once.",
+    "expected_tags": ["dp"],
+    "expected_technique": "0/1 Knapsack DP",
+    "notes": "Classic knapsack"
+  },
+  {
+    "query_id": "eval_007",
+    "problem_statement": "Given a string s, find the length of the longest substring without repeating characters.",
+    "expected_tags": ["strings", "two pointers"],
+    "expected_technique": "Sliding window with a hash set/map",
+    "notes": "Classic sliding window problem"
+  },
+  {
+    "query_id": "eval_008",
+    "problem_statement": "Given n cities connected by m bidirectional roads with costs, find the minimum cost to connect all cities into a single network.",
+    "expected_tags": ["graphs", "dsu"],
+    "expected_technique": "Minimum Spanning Tree (Kruskal's or Prim's)",
+    "notes": "Classic MST problem"
+  },
+  {
+    "query_id": "eval_009",
+    "problem_statement": "Given an array, answer queries of the form 'are elements at index i and j in the same group', where groups can be merged by union operations.",
+    "expected_tags": ["dsu"],
+    "expected_technique": "Union-Find / Disjoint Set Union",
+    "notes": "Classic DSU use case"
+  },
+  {
+    "query_id": "eval_010",
+    "problem_statement": "Given a value V and an array of coin denominations, find the minimum number of coins needed to make value V, or determine it's impossible.",
+    "expected_tags": ["dp"],
+    "expected_technique": "Coin change DP",
+    "notes": "Classic unbounded knapsack-style DP"
+  }
+]
